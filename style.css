@@ -1,0 +1,131 @@
+/*reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*cuerpo*/
+body{
+    font-family: 'Segoe UI', sans-serif;
+        line-height: 1,6;
+        color: #333;
+}
+/*encabezado*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ff9f43;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+}
+header .banner{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+/*menu*/
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 1rem;
+    border-top: 1px solid #fff;
+}
+nav a .active{
+    text-decoration: underline;
+}
+.menu-toggle{
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+}
+/*baner*/
+.inicio{
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+/*boton*/
+.inicio button{
+    padding: 0,7rem;
+    border: none;
+    background: #ff9f43;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+/*grid de productos*/
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+}
+.card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 1);
+    text-align: center;
+    padding: 1rem;
+}
+.car img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+/*formulario*/
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 2rem auto;
+}
+form input, form textarea{
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button{
+    background: #ff9f43;
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/*footer*/
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+/*responsive*/
+@media (max-width: 768px){
+    nav{
+        display: none;
+        flex-direction: column;
+        background: #ff9f43;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+    }
+    /*nav a{}*/
+    .menu-toggle{
+        display: block;
+    }
+    nav .active{
+        display: flex;
+    }
+}
